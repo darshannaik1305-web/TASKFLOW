@@ -1,0 +1,40 @@
+# Environment Secrets & Credentials
+.env
+.env.local
+.env.*.local
+*.env
+application-local.properties
+
+# Log Files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Node / Package Modules (Frontend)
+node_modules/
+/FRONTEND/dist/
+/FRONTEND/node_modules/
+.eslintcache
+
+# Build Target Directories (Backend)
+/BACKEND/target/
+/BACKEND/.mvn/wrapper/maven-wrapper.jar
+build/
+bin/
+
+# Editor / IDE settings
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+.apt_generated/
+
+# OS Files
+.DS_Store
+Thumbs.db

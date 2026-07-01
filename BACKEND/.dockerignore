@@ -1,0 +1,13 @@
+target/
+*.jar
+.mvn/
+.git/
+.gitignore
+.dockerignore
+Dockerfile
+docker-compose.yml
+*.cmd
+mvnw
+.env
+.env.example
+README.md
